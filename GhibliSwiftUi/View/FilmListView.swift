@@ -7,12 +7,21 @@
 
 import SwiftUI
 
+
 struct FilmListView: View {
+    @StateObject var viewModel: FilmsViewModel = FilmsViewModel()
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        List(viewModel.films) {
+            Text($0.title)
+        }
+        .task {
+            await viewModel.fetchFilms()
+        }
     }
 }
 
 #Preview {
     FilmListView()
+        .environmentObject(FilmsViewModel())
 }

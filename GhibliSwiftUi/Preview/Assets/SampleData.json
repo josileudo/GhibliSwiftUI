@@ -1,0 +1,74 @@
+{
+    
+    "films": [
+        {
+            "id": "12cfb892-aac0-4c5b-94af-521852e46d6a",
+            "title": "Grave of the Fireflies",
+            "original_title": "火垂るの墓",
+            "original_title_romanised": "Hotaru no haka",
+            "image": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qG3RYlIVpTYclR9TYIsy8p7m7AT.jpg",
+            "movie_banner": "https://image.tmdb.org/t/p/original/vkZSd0Lp8iCVBGpFH9L7LzLusjS.jpg",
+            "description": "In the latter part of World War II, a boy and his sister, orphaned when their mother is killed in the firebombing of Tokyo, are left to survive on their own in what remains of civilian life in Japan. The plot follows this boy and his sister as they do their best to survive in the Japanese countryside, battling hunger, prejudice, and pride in their own quiet, personal battle.",
+            "director": "Isao Takahata",
+            "producer": "Toru Hara",
+            "release_date": "1988",
+            "running_time": "89",
+            "rt_score": "97",
+            "people": [
+                "https://ghibliapi.vercel.app/people/"
+            ],
+            "species": [
+                "https://ghibliapi.vercel.app/species/af3910a6-429f-4c74-9ad5-dfe1c4aa04f2"
+            ],
+            "locations": [
+                "https://ghibliapi.vercel.app/locations/"
+            ],
+            "vehicles": [
+                "https://ghibliapi.vercel.app/vehicles/"
+            ],
+            "url": "https://ghibliapi.vercel.app/films/12cfb892-aac0-4c5b-94af-521852e46d6a"
+        },
+        {
+            "id": "5fdfb320-2a02-49a7-94ff-5ca418cae602",
+            "title": "When Marnie Was There",
+            "original_title": "思い出のマーニー",
+            "original_title_romanised": "Omoide no Marnie",
+            "image": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vug1dvDI1tSa60Z8qjCuUE7ntkO.jpg",
+            "movie_banner": "https://image.tmdb.org/t/p/original/axUX7urQDwCGQ9qbgh2Yys7qY9J.jpg",
+            "description": "The film follows Anna Sasaki living with her relatives in the seaside town. Anna comes across a nearby abandoned mansion, where she meets Marnie, a mysterious girl who asks her to promise to keep their secrets from everyone. As the summer progresses, Anna spends more time with Marnie, and eventually Anna learns the truth about her family and foster care.",
+            "director": "Hiromasa Yonebayashi",
+            "producer": "Yoshiaki Nishimura",
+            "release_date": "2014",
+            "running_time": "103",
+            "rt_score": "92",
+            "people": [
+                "https://ghibliapi.vercel.app/people/"
+            ],
+            "species": [
+                "https://ghibliapi.vercel.app/species/af3910a6-429f-4c74-9ad5-dfe1c4aa04f2"
+            ],
+            "locations": [
+                "https://ghibliapi.vercel.app/locations/"
+            ],
+            "vehicles": [
+                "https://ghibliapi.vercel.app/vehicles/"
+            ],
+            "url": "https://ghibliapi.vercel.app/films/5fdfb320-2a02-49a7-94ff-5ca418cae602"
+        },
+    ],
+    "People": [
+        {
+            "id": "ba924631-068e-4436-b6de-f3283fa848f0",
+            "name": "Ashitaka",
+            "gender": "male",
+            "age": "late teens",
+            "eye_color": "brown",
+            "hair_color": "brown",
+            "films": [
+                "https://ghibliapi.vercel.app/films/030555b3-4c92-4fce-93fb-e70c3ae3df8b"
+            ],
+            "species": "https://ghibliapi.vercel.app/species/af3910a6-429f-4c74-9ad5-dfe1c4aa04f2",
+            "url": "https://ghibliapi.vercel.app/people/ba924631-068e-4436-b6de-f3283fa848f0"
+        }
+    ]
+}
